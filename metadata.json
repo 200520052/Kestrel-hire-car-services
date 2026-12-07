@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Fleet & Hire",
+  "description": "Executive car service quotation platform with tiered daily fleet rates, direct WhatsApp dispatch, Admin process monitoring, and Super Admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

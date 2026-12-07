@@ -1,0 +1,221 @@
+{
+  "vehicles": [
+    {
+      "id": "veh-toyota-axio",
+      "name": "Toyota Axio",
+      "tier": "Saloon",
+      "categoryLabel": "Standard Saloon",
+      "dailyRate": 4000,
+      "seats": 5,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "luggage": 3,
+      "status": "Available",
+      "imagePath": "/src/assets/images/car_saloon_axio_1796304662775.jpg",
+      "highlights": [
+        "Fuel-efficient urban drive",
+        "Dual-zone A/C",
+        "Bluetooth audio"
+      ]
+    },
+    {
+      "id": "veh-nissan-note",
+      "name": "Nissan Note",
+      "tier": "Saloon",
+      "categoryLabel": "Compact Saloon",
+      "dailyRate": 3500,
+      "seats": 5,
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "luggage": 2,
+      "status": "Available",
+      "imagePath": "/src/assets/images/car_saloon_note_1796304662566.jpg",
+      "highlights": [
+        "Eco hybrid efficiency",
+        "Easy city parking",
+        "Rear parking camera"
+      ]
+    },
+    {
+      "id": "veh-toyota-premio",
+      "name": "Toyota Premio",
+      "tier": "Saloon",
+      "categoryLabel": "Executive Saloon",
+      "dailyRate": 5500,
+      "seats": 5,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "luggage": 4,
+      "status": "Available",
+      "imagePath": "/src/assets/images/car_saloon_premio_1796304662863.jpg",
+      "highlights": [
+        "Spacious rear legroom",
+        "Wood-trim cabin",
+        "Corporate travel favorite"
+      ]
+    },
+    {
+      "id": "veh-range-rover-2024",
+      "name": "Range Rover Autobiography 2024",
+      "tier": "SUV",
+      "categoryLabel": "Flagship Luxury SUV",
+      "dailyRate": 45000,
+      "seats": 5,
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "luggage": 5,
+      "status": "Available",
+      "imagePath": "/src/assets/images/car_suv_range_rover_1796304664034.jpg",
+      "highlights": [
+        "2024 Executive spec",
+        "Meridian signature sound",
+        "VIP & diplomatic hire"
+      ]
+    },
+    {
+      "id": "veh-toyota-land-cruiser",
+      "name": "Toyota Land Cruiser",
+      "tier": "SUV",
+      "categoryLabel": "Executive 4x4 SUV",
+      "dailyRate": 25000,
+      "seats": 7,
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "luggage": 6,
+      "status": "Available",
+      "imagePath": "/src/assets/images/car_suv_land_cruiser_1796304663968.jpg",
+      "highlights": [
+        "Full-time 4WD",
+        "All-terrain suspension",
+        "Long-distance & safari ready"
+      ]
+    },
+    {
+      "id": "veh-toyota-kakadu",
+      "name": "Toyota Kakadu",
+      "tier": "SUV",
+      "categoryLabel": "Prado Kakadu 4x4 SUV",
+      "dailyRate": 18000,
+      "seats": 7,
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "luggage": 5,
+      "status": "Available",
+      "imagePath": "/assets/aistudio/image_f8ab6336.png",
+      "highlights": [
+        "7-seat leather interior",
+        "Adaptive terrain control",
+        "Sunroof & cool box"
+      ]
+    }
+  ],
+  "quotations": [
+    {
+      "id": "qt-80d61767",
+      "referenceCode": "QT-2026-1001",
+      "vehicleId": "veh-toyota-land-cruiser",
+      "vehicleName": "Toyota Land Cruiser",
+      "vehicleTier": "SUV",
+      "dailyRate": 25000,
+      "pickupDate": "2026-12-08",
+      "returnDate": "2026-12-11",
+      "days": 3,
+      "serviceMode": "Self-Drive",
+      "chauffeurFeeTotal": 0,
+      "addOns": [],
+      "addOnsTotal": 0,
+      "discountAmount": 0,
+      "promoCode": null,
+      "promoDiscountAmount": 0,
+      "totalAmount": 75000,
+      "depositAmount": 18750,
+      "currency": "KES",
+      "clientName": "Eugene Isigi Isambe",
+      "clientPhone": "+254111810188",
+      "clientEmail": "eisigi84@gmail.com",
+      "pickupLocation": "City Center / Main Office",
+      "notes": "",
+      "status": "Pending",
+      "whatsappDispatched": false,
+      "createdAt": "2026-12-07T08:02:17.256Z",
+      "updatedAt": "2026-12-07T08:02:17.256Z"
+    }
+  ],
+  "promoCodes": [
+    {
+      "id": "promo-corp10",
+      "code": "CORP10",
+      "discountPercent": 10,
+      "label": "Corporate Partner (10% off)",
+      "active": true
+    },
+    {
+      "id": "promo-weekend5",
+      "code": "WEEKEND5",
+      "discountPercent": 5,
+      "label": "Weekend Hire (5% off)",
+      "active": true
+    }
+  ],
+  "processLogs": [
+    {
+      "id": "log-e42a048a",
+      "timestamp": "2026-12-07T08:03:26.186Z",
+      "eventType": "AUTH_EVENT",
+      "actor": "admin",
+      "status": "OK",
+      "message": "Admin session authenticated."
+    },
+    {
+      "id": "log-7ceab8e4",
+      "timestamp": "2026-12-07T08:02:17.256Z",
+      "eventType": "QUOTE_CREATED",
+      "actor": "Eugene Isigi Isambe",
+      "status": "OK",
+      "message": "Quotation QT-2026-1001 generated for Toyota Land Cruiser (3d, KES 75000).",
+      "meta": {
+        "referenceCode": "QT-2026-1001",
+        "vehicleId": "veh-toyota-land-cruiser",
+        "days": 3,
+        "totalAmount": 75000
+      }
+    },
+    {
+      "id": "log-e4d98526",
+      "timestamp": "2026-12-07T08:01:45.997Z",
+      "eventType": "HEALTH_CHECK",
+      "actor": "system",
+      "status": "OK",
+      "message": "Fleet quotation store initialized with Saloon and SUV tiers.",
+      "meta": {
+        "vehicleCount": 6
+      }
+    }
+  ],
+  "settings": {
+    "companyName": "Kestrel Fleet & Hire",
+    "whatsappNumber": "87",
+    "supportEmail": "reservations@kesthelfleet.com",
+    "currency": "KES",
+    "chauffeurDailyFee": 3000,
+    "airportTransferFee": 2500,
+    "upcountryPermitFee": 3500,
+    "childSeatFee": 1000,
+    "multiDayDiscountThreshold": 7,
+    "multiDayDiscountPercent": 10,
+    "enableChauffeurOption": true,
+    "enableMultiDayDiscount": true,
+    "enableAddOns": true,
+    "enablePromoCodes": true,
+    "depositPercent": 25,
+    "paymentLinkUrl": "",
+    "paymentInstructions": "A 25% booking deposit locks your vehicle and driver schedule. Pay via M-Pesa, bank transfer, or card link once confirmed on WhatsApp.",
+    "maintenanceMode": false,
+    "supabaseSyncEnabled": false,
+    "quoteTermsNote": "Daily rates cover 24-hour hire periods with standard comprehensive insurance. Final vehicle dispatch is confirmed upon verification via WhatsApp."
+  },
+  "auth": {
+    "adminHash": null,
+    "superAdminHash": null
+  }
+}
